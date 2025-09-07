@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Team | Fertiglobe OT Manufacturing</title>
+    <meta name="description" content="Fertiglobe OT champions and leadership network.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Roboto+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+      .team-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 16px; }
+      .member { display: grid; grid-template-columns: 56px 1fr; gap: 12px; align-items: center; }
+      .avatar { width: 56px; height: 56px; border-radius: 12px; background: #15213b; border: 1px solid var(--border); display: grid; place-items: center; color: var(--muted); font-weight: 700; }
+      .role { color: var(--muted); margin: 2px 0 6px; font-size: 14px; }
+      @media (max-width: 920px) { .team-grid { grid-template-columns: repeat(2, 1fr); } }
+      @media (max-width: 600px) { .team-grid { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body class="page">
+    <header class="site-header" id="top">
+        <div class="container header-inner">
+            <a class="brand" href="index.html" aria-label="Fertiglobe Home">
+                <img src="assets/logo.svg" alt="Fertiglobe logo" class="logo">
+                <span class="brand-text">Fertiglobe</span>
+            </a>
+            <nav class="site-nav" aria-label="Primary">
+                <button class="nav-toggle" aria-expanded="false" aria-controls="primary-menu">Menu</button>
+                <ul id="primary-menu" class="nav-list">
+                    <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+                    <li><a href="projects.html" data-i18n="nav.projects">Projects</a></li>
+                    <li><a class="active" href="team.html" data-i18n="nav.team">Team</a></li>
+                    <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+                </ul>
+                <div class="header-actions">
+                    <button id="theme-toggle" class="icon-btn" aria-label="Toggle theme" title="Toggle theme">🌓</button>
+                    <button id="lang-toggle" class="icon-btn" aria-label="Toggle language" title="English / العربية">ع</button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <h1 data-i18n="team.title">Team & Champions</h1>
+                <p class="subtitle" data-i18n="team.subtitle">The network enabling digital transformation across plants.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2>Core OT Leadership</h2>
+                <div class="team-grid">
+                    <div class="card member">
+                        <div class="avatar">OT</div>
+                        <div>
+                            <h3>OT Manufacturing Lead</h3>
+                            <p class="role">Strategy, governance, and delivery</p>
+                            <p>Bridge HQ strategy and field execution, drive standards, and scale pilots.</p>
+                        </div>
+                    </div>
+                    <div class="card member">
+                        <div class="avatar">IT</div>
+                        <div>
+                            <h3>IT/ERP Integration Lead</h3>
+                            <p class="role">Enterprise integrations and data platforms</p>
+                            <p>Align OT data flows with ERP, CMMS, and analytics platforms.</p>
+                        </div>
+                    </div>
+                    <div class="card member">
+                        <div class="avatar">SEC</div>
+                        <div>
+                            <h3>OT Cybersecurity</h3>
+                            <p class="role">IEC 62443 baseline and hardening</p>
+                            <p>Network segmentation, patch governance, and incident readiness.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section alt">
+            <div class="container">
+                <h2>Digitalization Champions</h2>
+                <div class="team-grid">
+                    <div class="card member">
+                        <div class="avatar">F</div>
+                        <div>
+                            <h3>Fertil Champion</h3>
+                            <p class="role">Rotating equipment, predictive maintenance</p>
+                            <p>Co-owns vibration pilot; drives adoption on the shop floor.</p>
+                        </div>
+                    </div>
+                    <div class="card member">
+                        <div class="avatar">E</div>
+                        <div>
+                            <h3>EBIC Champion</h3>
+                            <p class="role">OEE, historian integration</p>
+                            <p>Co-owns OEE dashboard; standardizes tags and loss codes.</p>
+                        </div>
+                    </div>
+                    <div class="card member">
+                        <div class="avatar">EF</div>
+                        <div>
+                            <h3>EFC Champion</h3>
+                            <p class="role">Utilities and energy efficiency</p>
+                            <p>Leads utilities monitoring and energy KPI alignment.</p>
+                        </div>
+                    </div>
+                    <div class="card member">
+                        <div class="avatar">S</div>
+                        <div>
+                            <h3>Sorfert Champion</h3>
+                            <p class="role">Standards and governance</p>
+                            <p>Coordinates cross-site standards and cybersecurity controls.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>© <span id="year"></span> Fertiglobe. All rights reserved.</p>
+            <a href="#top" class="back-to-top" aria-label="Back to top">↑</a>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+    
+</html>
+
+

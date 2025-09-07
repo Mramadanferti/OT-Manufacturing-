@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Contact | Fertiglobe OT Manufacturing</title>
+    <meta name="description" content="Contact Fertiglobe OT Manufacturing team.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Roboto+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+      .form { display: grid; gap: 12px; max-width: 720px; }
+      .field { display: grid; gap: 6px; }
+      .field label { font-weight: 600; }
+      .input, .textarea, .select { background: #0e1528; border: 1px solid var(--border); color: var(--text); border-radius: 10px; padding: 10px 12px; }
+      .textarea { min-height: 140px; resize: vertical; }
+      .row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+      @media (max-width: 720px) { .row { grid-template-columns: 1fr; } }
+      .note { color: var(--muted); font-size: 14px; }
+    </style>
+</head>
+<body class="page">
+    <header class="site-header" id="top">
+        <div class="container header-inner">
+            <a class="brand" href="index.html" aria-label="Fertiglobe Home">
+                <img src="assets/logo.svg" alt="Fertiglobe logo" class="logo">
+                <span class="brand-text">Fertiglobe</span>
+            </a>
+            <nav class="site-nav" aria-label="Primary">
+                <button class="nav-toggle" aria-expanded="false" aria-controls="primary-menu">Menu</button>
+                <ul id="primary-menu" class="nav-list">
+                    <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+                    <li><a href="projects.html" data-i18n="nav.projects">Projects</a></li>
+                    <li><a href="team.html" data-i18n="nav.team">Team</a></li>
+                    <li><a class="active" href="contact.html" data-i18n="nav.contact">Contact</a></li>
+                </ul>
+                <div class="header-actions">
+                    <button id="theme-toggle" class="icon-btn" aria-label="Toggle theme" title="Toggle theme">🌓</button>
+                    <button id="lang-toggle" class="icon-btn" aria-label="Toggle language" title="English / العربية">ع</button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <h1 data-i18n="contact.title">Contact</h1>
+                <p class="subtitle" data-i18n="contact.subtitle">Reach the OT Manufacturing team for pilots, standards, or support.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="grid two">
+                    <div class="card">
+                        <h2 data-i18n="contact.form.title">Send a Message</h2>
+                        <form class="form" id="contact-form">
+                            <div class="row">
+                                <div class="field">
+                                    <label for="name" data-i18n="contact.form.name">Name</label>
+                                    <input class="input" id="name" name="name" type="text" placeholder="Your name" required>
+                                </div>
+                                <div class="field">
+                                    <label for="email" data-i18n="contact.form.email">Email</label>
+                                    <input class="input" id="email" name="email" type="email" placeholder="you@company.com" required>
+                                </div>
+                            </div>
+                            <div class="field">
+                                <label for="topic" data-i18n="contact.form.topic">Topic</label>
+                                <select class="select" id="topic" name="topic">
+                                    <option data-i18n="contact.form.topic_pilot">Pilot Inquiry</option>
+                                    <option data-i18n="contact.form.topic_standards">Standards & Governance</option>
+                                    <option data-i18n="contact.form.topic_data">Data & Integration</option>
+                                    <option data-i18n="contact.form.topic_other">Other</option>
+                                </select>
+                            </div>
+                            <div class="field">
+                                <label for="message" data-i18n="contact.form.message">Message</label>
+                                <textarea class="textarea" id="message" name="message" placeholder="How can we help?" required></textarea>
+                            </div>
+                            <div>
+                                <button type="submit" class="btn primary" data-i18n="contact.form.send">Send</button>
+                                <span class="note" data-i18n="contact.form.note">This demo form submits locally (no backend).</span>
+                            </div>
+                        </form>
+                    </div>
+                    <div class="card">
+                        <h2 data-i18n="contact.info.title">Contact Info</h2>
+                        <p><strong data-i18n="contact.info.email_label">Email:</strong> ot-manufacturing@fertiglobe.com</p>
+                        <p><strong data-i18n="contact.info.hq_label">HQ:</strong> Abu Dhabi, UAE</p>
+                        <p><strong data-i18n="contact.info.plants_label">Plants:</strong> Fertil, EBIC, EFC, Sorfert</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>© <span id="year"></span> Fertiglobe. All rights reserved.</p>
+            <a href="#top" class="back-to-top" aria-label="Back to top">↑</a>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+      (function(){
+        var form = document.getElementById('contact-form');
+        if (!form) return;
+        form.addEventListener('submit', function(e){
+          e.preventDefault();
+          var data = new FormData(form);
+          var payload = {};
+          data.forEach(function(value, key){ payload[key] = value; });
+          alert('Thanks! Your message was captured locally:\n\n' + JSON.stringify(payload, null, 2));
+          form.reset();
+        });
+      })();
+    </script>
+</body>
+    
+</html>
+
+

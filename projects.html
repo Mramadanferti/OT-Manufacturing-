@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Projects | Fertiglobe OT Manufacturing</title>
+    <meta name="description" content="Pilot and initiative portfolio for Fertiglobe OT Manufacturing.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Roboto+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="page">
+    <header class="site-header" id="top">
+        <div class="container header-inner">
+            <a class="brand" href="index.html" aria-label="Fertiglobe Home">
+                <img src="assets/logo.svg" alt="Fertiglobe logo" class="logo">
+                <span class="brand-text">Fertiglobe</span>
+            </a>
+            <nav class="site-nav" aria-label="Primary">
+                <button class="nav-toggle" aria-expanded="false" aria-controls="primary-menu">Menu</button>
+                <ul id="primary-menu" class="nav-list">
+                    <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+                    <li><a class="active" href="projects.html" data-i18n="nav.projects">Projects</a></li>
+                    <li><a href="team.html" data-i18n="nav.team">Team</a></li>
+                    <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+                </ul>
+                <div class="header-actions">
+                    <button id="theme-toggle" class="icon-btn" aria-label="Toggle theme" title="Toggle theme">🌓</button>
+                    <button id="lang-toggle" class="icon-btn" aria-label="Toggle language" title="English / العربية">ع</button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <h1 data-i18n="projects.title">Projects & Pilots</h1>
+                <p class="subtitle" data-i18n="projects.subtitle">High-impact pilots and initiatives accelerating Operations Excellence across Fertiglobe.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2>Active Pilots</h2>
+                <div class="grid two">
+                    <div class="card">
+                        <h3>Predictive Maintenance – Ammonia Reformer Compressors (Fertil)</h3>
+                        <ul>
+                            <li>Scope: vibration & temperature analytics, model-based thresholds</li>
+                            <li>Data: historian + wireless sensors</li>
+                            <li>Outcome target: -5% unplanned downtime, +2% energy efficiency</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <h3>OEE Dashboard – Historian Integration (EBIC)</h3>
+                        <ul>
+                            <li>Scope: availability, performance, quality with shift context</li>
+                            <li>Data: SCADA tags + CMMS events</li>
+                            <li>Outcome target: +3% throughput via loss visibility</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section alt">
+            <div class="container">
+                <h2>Standardization Initiatives</h2>
+                <div class="grid two">
+                    <div class="card">
+                        <h3>Data Tag Standards</h3>
+                        <p>Unified tag taxonomy across plants to power analytics and KPIs.</p>
+                        <ul>
+                            <li>Naming convention and metadata schema</li>
+                            <li>Mapping for DCS/SCADA vendors</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <h3>Cybersecurity Baseline</h3>
+                        <p>OT security controls aligned to IEC 62443 maturity targets.</p>
+                        <ul>
+                            <li>Network segmentation and hardening</li>
+                            <li>Patch, backup, and access governance</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2>Pipeline</h2>
+                <div class="grid two">
+                    <div class="card">
+                        <h3>Wireless Vibration Program</h3>
+                        <p>Scale sensors to critical rotating assets across EBIC, EFC, Sorfert.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Digital Twin Readiness</h3>
+                        <p>Data quality, historian harmonization, and simulation tool evaluation.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>© <span id="year"></span> Fertiglobe. All rights reserved.</p>
+            <a href="#top" class="back-to-top" aria-label="Back to top">↑</a>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+    
+</html>
+
+
